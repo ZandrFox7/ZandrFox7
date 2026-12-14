@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:F7931E&height=200&section=header&text=ZandrFox%20%F0%9F%A6%8A&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Dise%C3%B1ador%20Web%20%E2%80%A2%20Lima%2C%20Per%C3%BA&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1a1b27&height=180&section=header&text=ZandrFox%20%F0%9F%A6%8A&fontSize=60&fontColor=F7931E&fontAlignY=40&desc=Dise%C3%B1ador%20Web%20%E2%80%A2%20Lima%2C%20Per%C3%BA&descSize=18&descAlignY=68&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
@@ -69,11 +69,7 @@ const zandrfox = {
   <img height="170" src="https://streak-stats.demolab.com?user=ZandrFox7&theme=tokyonight&hide_border=true&background=0d1117&ring=F7931E&fire=F7931E&currStreakLabel=F7931E" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZandrFox7&bg_color=0d1117&color=c9d1d9&line=F7931E&point=ffffff&area=true&area_color=F7931E&hide_border=true" width="100%" />
-</p>
-
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7931E,50:1a1b27,100:0d1117&height=120&section=footer&text=Hecho%20con%20%E2%98%95%20y%20cumbia%20en%20SJL%20%F0%9F%8E%B6&fontSize=18&fontColor=ffffff&fontAlignY=70" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,100:0d1117&height=80&section=footer&text=Hecho%20con%20%E2%98%95%20y%20cumbia%20en%20SJL%20%F0%9F%8E%B6&fontSize=18&fontColor=F7931E&fontAlignY=50" width="100%" />
 </p>
