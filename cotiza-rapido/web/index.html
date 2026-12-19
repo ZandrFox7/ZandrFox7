@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cotiza Rápido</title>
+<meta name="description" content="Cotizaciones, boletas y facturas electrónicas en un minuto, listas para enviar por WhatsApp.">
+<meta name="theme-color" content="#141517">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo"><i></i>Cotiza Rápido</div>
+  <nav id="nav" hidden>
+    <button data-v="docs">Documentos</button>
+    <button data-v="clients">Clientes</button>
+    <button data-v="products">Productos</button>
+    <button data-v="settings">Mi negocio</button>
+  </nav>
+  <div class="chip" id="who"></div>
+</div></header>
+<main id="main"><p class="note">Cargando…</p></main>
+<button class="btn pri fab" id="fab" hidden>+ Nueva cotización</button>
+<dialog id="dlg"><p id="dlgMsg"></p><div class="tools" style="justify-content:flex-end;margin:0"><button class="btn" id="dlgNo">Cancelar</button><button class="btn pri" id="dlgYes">Aceptar</button></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/store.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
